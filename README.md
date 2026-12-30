@@ -27,8 +27,6 @@ A conta é o peso dividido pela altura ao quadrado. Uma pessoa com 70 kg e 1,75 
 | Acima de 35 até 40 | Obesidade severa |
 | Acima de 40 | Obesidade mórbida |
 
-> O IMC é só uma referência geral para adultos e não substitui a avaliação de um profissional de saúde.
-
 ## ✨ Funcionalidades
 
 - Cálculo do IMC sem recarregar a página, com o resultado em duas casas decimais
