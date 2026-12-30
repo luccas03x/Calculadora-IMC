@@ -14,7 +14,7 @@
 
 ## 📌 Sobre
 
-Esse é um site feito só com HTML, CSS e JavaScript. Fiz ele em 2024, acompanhando o vídeo [**Como fazer uma calculadora de IMC RESPONSIVA com HTML, CSS e JavaScript**](https://www.youtube.com/watch?v=UBYqkpsafyI), da **Larissa Kich**.
+Esse é um mini projeto de estudo que fiz em 2024 só com HTML, CSS e JavaScript, para praticar formulários e condições.
 
 A conta é o peso dividido pela altura ao quadrado. Uma pessoa com 70 kg e 1,75 m, por exemplo, tem o IMC de 22,86. Depois da conta, o site mostra uma mensagem de acordo com o resultado:
 
@@ -56,9 +56,3 @@ A conta é o peso dividido pela altura ao quadrado. Uma pessoa com 70 kg e 1,75 
 - Fazer o traço verde embaixo do título com o pseudo-elemento `:after`
 - Tirar as setinhas que o navegador coloca nos campos de número
 - Adaptar o site para telas menores com media queries
-
-## 🙏 Créditos
-
-Esse é um projeto de estudo feito acompanhando o [vídeo](https://www.youtube.com/watch?v=UBYqkpsafyI) da **Larissa Kich** no YouTube.
-
-Os ícones da página são do [Font Awesome](https://fontawesome.com/) e a fonte Poppins é do [Google Fonts](https://fonts.google.com/specimen/Poppins). O link de mais informações leva para o [Mundo Educação](https://mundoeducacao.uol.com.br/saude-bem-estar/imc.html).
