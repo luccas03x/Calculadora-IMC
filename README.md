@@ -48,14 +48,6 @@ A conta é o peso dividido pela altura ao quadrado. Uma pessoa com 70 kg e 1,75 
 - Git e GitHub
 - GitHub Pages (hospedagem)
 
-## 🔧 O que eu mudei nesta revisão
-
-Em 2026, revisei o projeto com a ajuda do **Claude**, que encontrou e corrigiu estes problemas:
-
-- O campo de peso só aceitava números inteiros. Agora dá para digitar valores como 70,5.
-- Quem digitava a altura em centímetros recebia um IMC de 0,00. Agora o site converte para metros antes da conta.
-- Peso e altura zerados ou negativos não são mais aceitos.
-
 ## 🧠 O que eu aprendi
 
 - Ouvir o envio de um formulário com o evento `submit` e usar o `preventDefault` para a página não recarregar
