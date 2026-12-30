@@ -4,7 +4,12 @@ form.addEventListener('submit', function(event) {
     event.preventDefault();
 
     const weight = document.getElementById('weight').value;
-    const height = document.getElementById('height').value;
+    let height = document.getElementById('height').value;
+
+    // Se a altura foi digitada em centímetros (175), converte para metros (1.75)
+    if (height > 3) {
+        height = height / 100;
+    }
 
     const bmi = (weight / (height * height)).toFixed(2);
 
